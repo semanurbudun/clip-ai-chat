@@ -1,0 +1,8 @@
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+ddgs>=1.0.0
+trafilatura>=1.8.0
+open_clip_torch>=2.20.0
